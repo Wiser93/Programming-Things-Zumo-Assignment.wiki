@@ -1,0 +1,2 @@
+# Corners
+When the Zumo detects a corner it will reverse a small distance and then stop. This then allows for the user to control the Zumo around the corner. Whichever way the Zumo is turned first will be the direction that the Zumo records the corner as being. Once the Zumo is in position then the user can press 'c' and normal corridor behaviour will resume.
